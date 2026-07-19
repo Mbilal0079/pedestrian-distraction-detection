@@ -1,0 +1,126 @@
+# ================================
+# 🔐 ENV & SECRETS (CRITICAL)
+# ================================
+.env
+!.env.example
+*.env
+*.key
+*.pem
+*.crt
+secrets.yaml
+configs/*secret*.yaml
+youfocus/
+
+# ================================
+# 🧠 MODELS & ARTIFACTS (ONLY FILES, NOT FOLDER)
+# ================================
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.pkl
+*.joblib
+
+# Ignore model weights ONLY inside artifacts
+artifacts/**/*.pth
+artifacts/**/*.pt
+artifacts/**/*.bin
+artifacts/**/*.onnx
+artifacts/**/*.ckpt
+
+# ================================
+# 📊 DATA (RAW / PROCESSED)
+# ================================
+data/raw/
+data/interim/
+data/processed/
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.feather
+
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# ================================
+# 📈 LOGS & OUTPUTS
+# ================================
+logs/
+*.log
+wandb/
+mlruns/
+tensorboard/
+runs/
+
+#=================================
+#  Hide hugging Fcae folders
+#=================================
+pvs_backend/
+/pvs_backend
+./pvs_backend
+
+# ================================
+# 🐍 PYTHON CACHE
+# ================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ================================
+# 🧪 TEST & COVERAGE
+# ================================
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+# ================================
+# 📦 BUILD FILES
+# ================================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ================================
+# 🧰 IDE / EDITOR
+# ================================
+.vscode/
+.idea/
+
+# ================================
+# 🖥️ OS FILES
+# ================================
+.DS_Store
+Thumbs.db
+
+# ================================
+# 🐳 DOCKER
+# ================================
+*.tar
+
+# ================================
+# 📓 NOTEBOOKS
+# ================================
+.ipynb_checkpoints/
+
+# ================================
+# ⚙️ CACHE / TEMP
+# ================================
+tmp/
+temp/
+.cache/
+
+# ================================
+# 🌐 FRONTEND (EXCLUDE)
+# ================================
+frontend/
+
+# ================================
+# 🔐 BACKEND ENV
+# ================================
+backend/.env
