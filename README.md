@@ -1034,7 +1034,7 @@ Special thanks to:
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-AdnanKhaan11-181717?style=for-the-badge&logo=github)](https://github.com/AdnanKhaan11/Pedestrian-Distraction-Detection)
+[![GitHub](https://img.shields.io/badge/GitHub-Mbilal0079-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mbilal0079)
 
 <br/>
 
